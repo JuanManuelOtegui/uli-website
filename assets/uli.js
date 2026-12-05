@@ -194,3 +194,12 @@ D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest(
 /* ---------- init ---------- */
 if(LANG!=='en') applyLang(LANG); else { $$('.lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-l')==='en')}); }
 })();
+
+/* ---------- investor guide: download in the current site language ---------- */
+(function(){var F={en:'ULI-Guide-Buying-Farmland-Uruguay-EN.pdf',es:'ULI-Guia-Comprar-Campo-Uruguay-ES.pdf',pt:'ULI-Guia-Comprar-Terra-Uruguai-PT.pdf'};
+function lang(){var l=(document.documentElement.lang||'en').slice(0,2);return F[l]?l:'en';}
+function set(){var l=lang();Array.prototype.forEach.call(document.querySelectorAll('a[data-guide]'),function(a){a.href='/assets/docs/'+F[l];});}
+set();
+try{new MutationObserver(set).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});}catch(e){}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-guide]');if(!a)return;set();try{if(window.gtag)gtag('event','guide_download',{language:lang()});}catch(x){}});
+})();
