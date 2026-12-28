@@ -37,24 +37,24 @@ var ADV={
   es:['Eficiencia de crecimiento biológico','Clima templado con ~1.200 mm de lluvia anual. Más del 90% de la tierra apta para uso agrícola o forestal productivo. Suelos entre los más productivos de Sudamérica. Productividad biológica durante todo el año con un riesgo climático mínimo.']}
 };
 var MODELS=[
- {en:{t:'Forestry',tag:'Own production or lease',price:'US$2,800–3,500',rent:'~US$169 per hectare per year (2025)',y:'~4.8–6.0% (rent ÷ price, before costs and taxes)',
-      src:'Sources: ULI market data (land prices); MGAP-DIEA (lease rents, 2025).',
-      tr:['Timber sold under 12 or 24-year contracts with the pulp and sawmill industry','Income-tax exemption for 12 years on forestry-priority soils (Law 15,939)','Own production or fixed lease of the land']},
-  es:{t:'Forestación',tag:'Producción propia o arrendamiento',price:'US$2.800–3.500',rent:'~US$169 por hectárea por año (2025)',y:'~4,8–6,0% (renta ÷ precio, antes de costos e impuestos)',
-      src:'Fuentes: datos de mercado de ULI (precios de la tierra); MGAP-DIEA (arrendamientos, 2025).',
-      tr:['Madera vendida mediante contratos de 12 o 24 años con la industria de celulosa y aserraderos','Exoneración del impuesto a la renta durante 12 años en suelos de prioridad forestal (Ley 15.939)','Producción propia o arrendamiento fijo de la tierra']}},
- {en:{t:'Livestock',tag:'Own production or lease',price:'US$1,900–3,700',rent:'~US$85 per hectare per year (2025)',y:'~2.3–4.5% (rent ÷ price, before costs and taxes)',
-      src:'Sources: MGAP-DIEA (land prices 2024–1H 2025; lease rents 2025). Price ranges built by ULI by department, CONEAT index and transaction size.',
+ {en:{t:'Forestry',tag:'Own production or lease',price:'US$3,000–3,800',rent:'~US$169 per hectare per year (2025)',y:'~4.4–5.6% (rent ÷ price, before costs and taxes)',
+      src:'Sources: ULI estimate based on MGAP-DIEA (land prices); MGAP-DIEA (lease rents, 2025).',
+      tr:['Land leased to pulp companies under 24 to 35-year contracts','Tax exemptions for certified quality-timber projects on forestry-priority soils (Law 15,939)','Own production or fixed lease of the land']},
+  es:{t:'Forestación',tag:'Producción propia o arrendamiento',price:'US$3.000–3.800',rent:'~US$169 por hectárea por año (2025)',y:'~4,4–5,6% (renta ÷ precio, antes de costos e impuestos)',
+      src:'Fuentes: estimación de ULI a partir de MGAP-DIEA (precios de la tierra); MGAP-DIEA (arrendamientos, 2025).',
+      tr:['Tierra arrendada a empresas de celulosa con contratos de 24 a 35 años','Exoneraciones fiscales para proyectos certificados de madera de calidad en suelos de prioridad forestal (Ley 15.939)','Producción propia o arrendamiento fijo de la tierra']}},
+ {en:{t:'Livestock',tag:'Own production or lease',price:'US$2,800–3,800',rent:'~US$85 per hectare per year (2025)',y:'~2.2–3.0% (rent ÷ price, before costs and taxes)',
+      src:'Sources: ULI estimate (land prices in livestock areas); MGAP-DIEA (lease rents, 2025).',
       tr:['Grass-fed cattle on natural pastures: breeding, backgrounding, finishing or full cycle','100% cattle traceability (Law 17,997, SNIG); beef is Uruguay’s #1 export (US$2.68B in 2025)','Own production or fixed annual lease in USD']},
-  es:{t:'Ganadería',tag:'Producción propia o arrendamiento',price:'US$1.900–3.700',rent:'~US$85 por hectárea por año (2025)',y:'~2,3–4,5% (renta ÷ precio, antes de costos e impuestos)',
-      src:'Fuentes: MGAP-DIEA (precios de la tierra 2024–1.er sem. 2025; arrendamientos 2025). Rangos de precio elaborados por ULI por departamento, índice CONEAT y tamaño de la operación.',
+  es:{t:'Ganadería',tag:'Producción propia o arrendamiento',price:'US$2.800–3.800',rent:'~US$85 por hectárea por año (2025)',y:'~2,2–3,0% (renta ÷ precio, antes de costos e impuestos)',
+      src:'Fuentes: estimación de ULI (precios de la tierra en zonas ganaderas); MGAP-DIEA (arrendamientos, 2025).',
       tr:['Ganado a pasto sobre campo natural: cría, recría, invernada o ciclo completo','100% de trazabilidad del ganado (Ley 17.997, SNIG); la carne vacuna es la principal exportación de Uruguay (US$2.680 millones en 2025)','Producción propia o arrendamiento anual fijo en dólares']}},
- {en:{t:'Agriculture',tag:'Own production or lease',price:'US$5,700–10,300',rent:'~US$275 per hectare per year (2025)',y:'~2.7–4.8% (rent ÷ price, before costs and taxes)',
-      src:'Sources: MGAP-DIEA (land prices 2024–1H 2025; lease rents 2025). Price ranges built by ULI by department, CONEAT index and transaction size. Rice belt: ULI estimate.',
-      tr:['Main crops: soybean, corn, wheat, barley and canola','Summer + winter double-cropping on high-CONEAT soils','Rice belt: lease rent of about US$296 per hectare per year on land of US$3,000–5,000 per hectare (ULI estimate; gross lease yield ~6–10%)','Own production or fixed lease to a certified producer']},
-  es:{t:'Agricultura',tag:'Producción propia o arrendamiento',price:'US$5.700–10.300',rent:'~US$275 por hectárea por año (2025)',y:'~2,7–4,8% (renta ÷ precio, antes de costos e impuestos)',
-      src:'Fuentes: MGAP-DIEA (precios de la tierra 2024–1.er sem. 2025; arrendamientos 2025). Rangos de precio elaborados por ULI por departamento, índice CONEAT y tamaño de la operación. Zona arrocera: estimación de ULI.',
-      tr:['Cultivos principales: soja, maíz, trigo, cebada y colza','Doble cultivo verano + invierno en suelos de alto índice CONEAT','Zona arrocera: arrendamiento de aproximadamente US$296 por hectárea por año sobre tierras de US$3.000–5.000 por hectárea (estimación de ULI; rendimiento bruto ~6–10%)','Producción propia o arrendamiento fijo a un productor certificado']}}
+ {en:{t:'Agriculture',tag:'Own production or lease',price:'US$5,900–9,700',rent:'~US$275 per hectare per year (2025)',y:'~2.8–4.7% (rent ÷ price, before costs and taxes)',
+      src:'Sources: MGAP-DIEA (land prices and lease rents, 2025). Rice belt: rent from MGAP-DIEA 2025; land prices, ULI estimate.',
+      tr:['Main crops: soybean, corn, wheat, barley and canola','Summer + winter double-cropping on high-CONEAT soils','Rice belt: lease rent of about US$174 per hectare per year on land of US$3,000–5,000 per hectare (gross lease yield ~3.5–5.8%)','Own production or fixed lease to a certified producer']},
+  es:{t:'Agricultura',tag:'Producción propia o arrendamiento',price:'US$5.900–9.700',rent:'~US$275 por hectárea por año (2025)',y:'~2,8–4,7% (renta ÷ precio, antes de costos e impuestos)',
+      src:'Fuentes: MGAP-DIEA (precios de la tierra y arrendamientos, 2025). Zona arrocera: renta de MGAP-DIEA 2025; precios de la tierra, estimación de ULI.',
+      tr:['Cultivos principales: soja, maíz, trigo, cebada y colza','Doble cultivo verano + invierno en suelos de alto índice CONEAT','Zona arrocera: arrendamiento de aproximadamente US$174 por hectárea por año sobre tierras de US$3.000–5.000 por hectárea (rendimiento bruto ~3,5–5,8%)','Producción propia o arrendamiento fijo a un productor certificado']}}
 ];
 
 (function(){var X=W.ULI_PT_X; if(!X) return; UI.pt=X.ui; for(var k in X.adv){ if(ADV[k]) ADV[k].pt=X.adv[k]; } X.models.forEach(function(m,i){ if(MODELS[i]) MODELS[i].pt=m; }); })();
